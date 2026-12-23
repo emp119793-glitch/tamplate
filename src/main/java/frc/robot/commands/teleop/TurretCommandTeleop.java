@@ -2,8 +2,6 @@ package frc.robot.commands.teleop;
 
 import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 import edu.wpi.first.wpilibj2.command.Command;
-import frc.robot.commands.debug.TurretDebugCommand;
-import frc.robot.subsystems.TurretSubystem;
 
 import java.util.function.Supplier;
 
