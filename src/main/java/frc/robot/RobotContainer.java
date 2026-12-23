@@ -24,8 +24,7 @@ public class RobotContainer {
 
     /* Settings */
     public static final Map<String, Boolean> robotSystems = Map.of(
-            "swerve", true,
-            "turret", true
+            "swerve", true
     );
 
     /* Controllers */
@@ -44,7 +43,6 @@ public class RobotContainer {
     /* Variables */
     private static boolean fieldRelative = true;
     private final Field2d field2d = new Field2d();
-    private int count = 1;
 
 
     public RobotContainer() {
@@ -71,12 +69,6 @@ public class RobotContainer {
                     swerveSubsystem, driverController
             ));
             driverController.touchpad().onTrue(new InstantCommand(swerveSubsystem::zeroHeading));
-        }
-
-        if (robotSystems.get("turret")) {
-            //turretSubystem.setDefaultCommand(new TurretCommandTeleop(turretSubystem,
-            //    driverController.getHID()::getCrossButton,driverController.getHID()::getTriangleButton,driverController.getHID()::getR1Button,driverController.getHID()::getL1Button,driverController::getL2Axis
-            //));
         }
 
     }
